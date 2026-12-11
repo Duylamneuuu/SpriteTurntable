@@ -1,0 +1,9 @@
+{
+  "character": "my_character",
+  "character_glb": "character.glb",
+  "output_dir": "out",
+  "framing": {"directions": 8, "cell_size": [64, 64]},
+  "motion": {"fps": 12, "clips": [
+    {"name": "idle", "action_match": "idle", "max_frames": 8, "loop": true}
+  ]}
+}

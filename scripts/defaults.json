@@ -1,0 +1,164 @@
+{
+  "schema_version": "sprite-turntable-0.1",
+  "camera_presets": {
+    "side_0": {
+      "pitch_deg": 0.0,
+      "default_directions": 2,
+      "direction_mode": "side_lr"
+    },
+    "hd2d_20": {
+      "pitch_deg": 20.0,
+      "default_directions": 8,
+      "direction_mode": "clockwise_from_south"
+    },
+    "hd2d_28": {
+      "pitch_deg": 28.0,
+      "default_directions": 8,
+      "direction_mode": "clockwise_from_south"
+    },
+    "iso_2to1_pixel": {
+      "pitch_deg": 26.565,
+      "default_directions": 8,
+      "direction_mode": "clockwise_from_south"
+    },
+    "iso_2to1": {
+      "pitch_deg": 30.0,
+      "default_directions": 8,
+      "direction_mode": "clockwise_from_south"
+    },
+    "iso_true": {
+      "pitch_deg": 35.264,
+      "default_directions": 8,
+      "direction_mode": "clockwise_from_south"
+    },
+    "rpgmaker": {
+      "pitch_deg": 40.0,
+      "default_directions": 4,
+      "direction_mode": "clockwise_from_south"
+    },
+    "topdown_45": {
+      "pitch_deg": 45.0,
+      "default_directions": 8,
+      "direction_mode": "clockwise_from_south"
+    },
+    "topdown_34": {
+      "pitch_deg": 65.0,
+      "default_directions": 8,
+      "direction_mode": "clockwise_from_south"
+    },
+    "top_90": {
+      "pitch_deg": 90.0,
+      "default_directions": 8,
+      "direction_mode": "clockwise_from_south"
+    }
+  },
+  "supported_directions": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "model_prep": {
+    "target_height_m": 1.75,
+    "head_scale": 1.0,
+    "in_place": true
+  },
+  "framing": {
+    "camera_preset": "hd2d_20",
+    "directions": 8,
+    "cell_size": [
+      96,
+      96
+    ],
+    "px_per_m": "auto_batch",
+    "outline_margin_px": 4
+  },
+  "motion": {
+    "fps": 12,
+    "clips": [
+      {
+        "name": "idle",
+        "max_frames": 8,
+        "action_match": "idle",
+        "loop": true,
+        "used_range": "auto"
+      }
+    ]
+  },
+  "lighting": {
+    "lighting_mode": "mix",
+    "lighting_mix": 0.35,
+    "toon3_light_dir": [
+      -0.42,
+      -0.62,
+      0.66
+    ],
+    "toon3_bands": [
+      [
+        0.0,
+        0.52
+      ],
+      [
+        0.46,
+        0.78
+      ],
+      [
+        0.68,
+        1.0
+      ]
+    ]
+  },
+  "pixel_art": {
+    "supersample": 4,
+    "vote_levels": 12,
+    "vote_cover": 0.45,
+    "palette_enabled": true,
+    "palette_colors": 24,
+    "palette_space": "oklab",
+    "palette_preserve_trail_colors": 3,
+    "outline_px": 1,
+    "outline_mode": "auto_dark",
+    "outline_dark_factor": 0.35,
+    "outline_fixed_hex": "#141018",
+    "outline_connectivity": 4
+  },
+  "weapon": {
+    "enabled": false,
+    "mesh_path": "",
+    "attach_bone": "mixamorig:RightHand",
+    "auto_orient": true,
+    "target_length_m": 1.1,
+    "offset_loc": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "offset_rot_deg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "slash_trail": {
+      "enabled": true,
+      "clips": [
+        "slash"
+      ],
+      "trail_frames": 3,
+      "substeps": 4,
+      "inner_hex": "#FFE6C2",
+      "outer_hex": "#C82626",
+      "min_tip_speed_mps": 2.5
+    }
+  },
+  "export": {
+    "layers": [
+      "full"
+    ],
+    "export_normal_map": true,
+    "max_sheet_width": 8192,
+    "gif_scale": 4
+  }
+}
